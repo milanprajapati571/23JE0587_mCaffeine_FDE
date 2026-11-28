@@ -3,7 +3,7 @@
 **Admission Number:** `23JE0587`  
 **Full Name:** Milan Prajapati  
 **Repository Name:** `23JE0587_mCaffeine_FDE`  
-**Live URL:** `<ADD_YOUR_VERCEL_URL_HERE>` *(deploy via Vercel in 3 minutes — instructions below)*
+**Live URL:** https://23je0587mcaffeine-41kewabvz-milan-prajapatis-projects-8e8db365.vercel.app
 
 ---
 
