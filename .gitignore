@@ -32,3 +32,6 @@ Thumbs.db
 
 # Tesseract OCR language data cache
 *.traineddata
+
+# Archives
+*.zip
