@@ -1,0 +1,45 @@
+{
+  "name": "pep-brands-po-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PEP Brands (mCaffeine & HYPHEN) Purchase Order Management & Approval Portal - FDE Assignment (23JE0587, Milan Prajapati)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed": "tsx scripts/seed.ts",
+    "seed:demo": "tsx scripts/seed.ts --with-demo-pos"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "bcryptjs": "^2.4.3",
+    "jose": "^6.0.10",
+    "lucide-react": "^0.479.0",
+    "mupdf": "^1.28.6",
+    "next": "15.2.4",
+    "pdf-parse": "1.1.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "tesseract.js": "^7.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.20",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.21.0",
+    "eslint-config-next": "15.2.4",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
